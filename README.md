@@ -15,33 +15,33 @@
 
 ---
 
-## What is RL-File-Switcher?
+## What is RL File Switcher?
 
-RL-File-Switcher is a lightweight Windows tray app for Rocket League players who want to switch between different cosmetic setups quickly — supports **Steam**, **Epic Games**, and both simultaneously.
+A Windows app that changes how Rocket League looks on your PC. It works with Steam and Epic Games.
 
-Instead of manually replacing files each time, RL-File-Switcher lets you:
+- **Swap items**: decals, wheels, boosts, toppers and more
+- **Choose colours** for your swaps
+- **Use custom maps and ball designs**
+- **Save presets** and apply them with one click
+- **Keep separate swaps for each account**, if you want
 
-- **Swap cosmetic files** (decals, wheels, toppers, boost effects, and more) with a single click
-- **Create profiles** to save and restore full cosmetic loadouts
-- **Bind profiles to accounts** — switching accounts automatically loads the right profile
-- **Run silently in the system tray** — launches with Windows, stays out of your way
-- **Get toast notifications** when profiles are switched automatically
+Only you see the changes. The app backs up the original files and can restore them.
 
-No game files are modified permanently. Originals are always preserved and can be restored instantly.
+## Good to know
+
+- The app changes Rocket League's own files: item, map and texture files.
+- While Rocket League is running, changes wait. They are applied when you close the game and press "Apply".
+- A game update can undo swaps. The app shows them as waiting, and you can apply them again.
+- Uninstalling the app restores the original files of your swaps.
+
+## Is this safe?
+
+The app does not touch the running game. It is not made or approved by Psyonix or Epic Games, and changing game files can break their terms. We cannot promise that it has no consequences for your account. Use it at your own risk.
+
+## Requirements
+
+Windows 10 or 11, and Microsoft Edge WebView2. If WebView2 is missing, the app offers Microsoft's setup.
 
 ---
 
-## Is this safe? (EAC)
-
-RL-File-Switcher **only ever modifies `.upk` files** — the cosmetic asset packages used by Rocket League. No executables, no configuration files, nothing else is touched.
-
-Easy Anti-Cheat (EAC) targets runtime manipulation: memory injection, DLL hooking, and process tampering. It does not monitor cosmetic asset files on disk.
-
-Additionally, the app **blocks all file swaps while Rocket League is running**, so files are only changed when EAC is fully inactive. Originals are always backed up and can be restored in one click.
-
-> Cosmetic UPK swapping has been practised by the Rocket League community for years without reported EAC issues. However, modding always carries some inherent risk — use at your own discretion.
-
----
-
-> This repository is the **official release channel** for RL-File-Switcher.
-> All releases here are used by the app for automatic updates.
+This is the official download page of RL File Switcher. The app gets its updates from here.
